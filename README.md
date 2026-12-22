@@ -397,8 +397,30 @@ analysis fully resolves.
 
 ## 9. Citation
 
-If you use this repository, please cite the associated manuscript once published, and/or this repository
-directly:
+Akhmetova et al. [Toward a Digital Emotional-Intelligence Tool for Faculty Motivation: A Self-Determination Theory-Grounded Feasibility Study of Theory-Guided Message Personalization](https://doi.org/10.3390/higheredu5030089). *Trends in Higher Education* (2026).
+
+<details>
+<summary>Cite the article (BibTeX)</summary>
+
+```bibtex
+@article{akhmetova2026motivation,
+  author  = {Akhmetova, Jamilya and Kuznetsov, Oleksandr and Oshanova, Nurzhamal and
+             Zhilkishbayev, Askhat},
+  title   = {{Toward a Digital Emotional-Intelligence Tool for Faculty Motivation: A
+             Self-Determination Theory-Grounded Feasibility Study of Theory-Guided
+             Message Personalization}},
+  journal = {Trends in Higher Education},
+  year    = {2026},
+  volume  = {5},
+  number  = {3},
+  pages   = {89},
+  doi     = {10.3390/higheredu5030089}
+}
+```
+
+</details>
+
+For the archived code and data, cite [Zenodo](https://doi.org/10.5281/zenodo.20817334).
 
 ```bibtex
 @software{ei_faculty_motivation,
@@ -408,14 +430,10 @@ directly:
             Zhilkishbayev, Askhat},
   year   = {2026},
   url    = {https://github.com/KuznetsovKarazin/ei-faculty-motivation},
-  DOI    = {https://doi.org/10.5281/zenodo.20817334},
-  note   = {Code and data release accompanying a manuscript submitted to Trends in Higher Education
-            (MDPI)}
+  DOI    = {10.5281/zenodo.20817334},
+  note   = {Code and data accompanying the article in Trends in Higher Education}
 }
 ```
-
-A Zenodo archival DOI for the exact code/data version underlying the submitted manuscript will be added
-here (and to `CITATION.cff`) once the corresponding GitHub release is archived on Zenodo.
 
 ## 10. License
 
